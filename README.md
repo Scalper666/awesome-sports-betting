@@ -82,6 +82,7 @@ Maintained by [Ian Alloway](https://github.com/ianalloway). Contributions welcom
 - [Transfermarkt](https://www.transfermarkt.com/) - Player valuations, transfer history, and squad information for soccer leagues globally.
 - [Open Football Data](https://github.com/openfootball) - Free open public domain football data covering leagues, cups, and national teams.
 - [European Soccer Database (Kaggle)](https://www.kaggle.com/datasets/hugomathien/soccer) - 25,000+ matches from 11 European leagues with player attributes from FIFA video games.
+- [Football Betting Predictions - Fully Settled Log (Kaggle)](https://www.kaggle.com/datasets/aibettingtips/football-betting-predictions-fully-settled-log) - Football predictions archived before kick-off and settled against real final scores, losses included — model probability, odds, closing odds, and CLV per pick. CC BY 4.0.
 
 ### Other Sports
 
@@ -186,6 +187,7 @@ Maintained by [Ian Alloway](https://github.com/ianalloway). Contributions welcom
 - [Odds Shark](https://www.oddsshark.com/) - Free odds comparison and historical line movement charts for major US sports.
 - [Action Network](https://www.actionnetwork.com/) - Odds comparison, public betting percentages, and sharp money indicators.
 - [SharpSide](https://sharpside.app/) - Bet tracking and analytics platform with CLV monitoring and bankroll visualization.
+- [AI Betting Tips - Model & CLV Log](https://ai-betting-tips.com/model) - Open methodology page with a fully settled public prediction log tracking closing line value on every published pick.
 
 ## DFS Tools
 
